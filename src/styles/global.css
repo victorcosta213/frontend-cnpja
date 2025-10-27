@@ -1,0 +1,26 @@
+body {
+  background-color: #f5f7fa;
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+.ant-card {
+  transition: all 0.3s ease;
+}
+
+.ant-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+@media (max-width: 992px) {
+  .menu-toggle {
+    display: inline-flex !important;
+  }
+}
+
+.ant-drawer .ant-drawer-content {
+  backdrop-filter: blur(3px);
+  background: rgba(0, 21, 41, 0.9);
+  color: white;
+}
